@@ -1,0 +1,14 @@
+{
+  "validation_samples": 2000,
+  "validation_seed": 2026,
+  "heldout_mae": 0.6546567546347778,
+  "weights": {
+    "tcn": 0.8,
+    "ssm": 0.2
+  },
+  "final_training": "validation checkpoint + six low-rate epochs using all 13673 labelled samples",
+  "output_rows": 3389,
+  "output_predictions": 325344,
+  "test_statistics_used": false,
+  "test_external_data_used": false
+}

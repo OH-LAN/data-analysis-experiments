@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "encoding": "UTF-8",
+  "rows": 3389,
+  "columns": 97,
+  "finite_predictions": 325344,
+  "header_and_ids_match_template": true,
+  "sha256": "11bd97a1c7941ffa71faa71f591fc072fb7e8ef6fd5657b7b900c12ac8e55264",
+  "limitations": "Schema checks cannot verify temperature scale, time alignment, leakage, or hidden-test MAE.",
+  "identical_to_reference": true
+}

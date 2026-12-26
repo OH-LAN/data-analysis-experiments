@@ -1,0 +1,271 @@
+{
+  "seed": 20261102,
+  "epochs": 3000,
+  "architecture": [
+    13,
+    16,
+    1
+  ],
+  "train_rows": 445,
+  "test_rows": 446,
+  "audit": [
+    {
+      "split": "train",
+      "column": "Pclass",
+      "missing_before": 0,
+      "missing_clean": 1,
+      "bad": 1,
+      "unique_before": 6,
+      "unique_after": 3
+    },
+    {
+      "split": "train",
+      "column": "Sex",
+      "missing_before": 0,
+      "missing_clean": 0,
+      "bad": 0,
+      "unique_before": 10,
+      "unique_after": 2
+    },
+    {
+      "split": "train",
+      "column": "Age",
+      "missing_before": 90,
+      "missing_clean": 98,
+      "bad": 8,
+      "unique_before": 75,
+      "unique_after": 72
+    },
+    {
+      "split": "train",
+      "column": "SibSp",
+      "missing_before": 0,
+      "missing_clean": 1,
+      "bad": 1,
+      "unique_before": 8,
+      "unique_after": 7
+    },
+    {
+      "split": "train",
+      "column": "Parch",
+      "missing_before": 0,
+      "missing_clean": 3,
+      "bad": 3,
+      "unique_before": 9,
+      "unique_after": 7
+    },
+    {
+      "split": "train",
+      "column": "Fare",
+      "missing_before": 0,
+      "missing_clean": 6,
+      "bad": 6,
+      "unique_before": 187,
+      "unique_after": 185
+    },
+    {
+      "split": "train",
+      "column": "Cabin",
+      "missing_before": 346,
+      "missing_clean": 346,
+      "bad": 0,
+      "unique_before": 89,
+      "unique_after": 89
+    },
+    {
+      "split": "train",
+      "column": "Embarked",
+      "missing_before": 0,
+      "missing_clean": 3,
+      "bad": 3,
+      "unique_before": 7,
+      "unique_after": 3
+    },
+    {
+      "split": "test",
+      "column": "Pclass",
+      "missing_before": 0,
+      "missing_clean": 4,
+      "bad": 4,
+      "unique_before": 7,
+      "unique_after": 3
+    },
+    {
+      "split": "test",
+      "column": "Sex",
+      "missing_before": 0,
+      "missing_clean": 0,
+      "bad": 0,
+      "unique_before": 10,
+      "unique_after": 2
+    },
+    {
+      "split": "test",
+      "column": "Age",
+      "missing_before": 97,
+      "missing_clean": 104,
+      "bad": 7,
+      "unique_before": 80,
+      "unique_after": 77
+    },
+    {
+      "split": "test",
+      "column": "SibSp",
+      "missing_before": 0,
+      "missing_clean": 2,
+      "bad": 2,
+      "unique_before": 9,
+      "unique_after": 7
+    },
+    {
+      "split": "test",
+      "column": "Parch",
+      "missing_before": 0,
+      "missing_clean": 3,
+      "bad": 3,
+      "unique_before": 9,
+      "unique_after": 6
+    },
+    {
+      "split": "test",
+      "column": "Fare",
+      "missing_before": 0,
+      "missing_clean": 7,
+      "bad": 7,
+      "unique_before": 180,
+      "unique_after": 177
+    },
+    {
+      "split": "test",
+      "column": "Cabin",
+      "missing_before": 341,
+      "missing_clean": 341,
+      "bad": 0,
+      "unique_before": 88,
+      "unique_after": 88
+    },
+    {
+      "split": "test",
+      "column": "Embarked",
+      "missing_before": 2,
+      "missing_clean": 4,
+      "bad": 2,
+      "unique_before": 9,
+      "unique_after": 3
+    }
+  ],
+  "fill": {
+    "Age": 28.0,
+    "SibSp": 0.0,
+    "Parch": 0.0,
+    "Fare": 14.5,
+    "Pclass": "3",
+    "Sex": "male",
+    "Embarked": "S"
+  },
+  "features": [
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "HasCabin",
+    "Pclass_1",
+    "Pclass_2",
+    "Pclass_3",
+    "Sex_female",
+    "Sex_male",
+    "Embarked_C",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "mean": {
+    "Age": 28.502044943820223,
+    "SibSp": 0.5280898876404494,
+    "Parch": 0.38202247191011235,
+    "Fare": 30.475814157303372
+  },
+  "std": {
+    "Age": 12.216889988321249,
+    "SibSp": 1.0984144613937263,
+    "Parch": 0.8493965865794152,
+    "Fare": 45.26823063543234
+  },
+  "knn": [
+    {
+      "k": 3,
+      "seconds": 0.03701720000026398,
+      "accuracy": 0.804932735426009,
+      "correct": 359
+    },
+    {
+      "k": 5,
+      "seconds": 0.036891200001264224,
+      "accuracy": 0.7892376681614349,
+      "correct": 352
+    },
+    {
+      "k": 7,
+      "seconds": 0.037914599997748155,
+      "accuracy": 0.8071748878923767,
+      "correct": 360
+    },
+    {
+      "k": 11,
+      "seconds": 0.038427100000262726,
+      "accuracy": 0.8071748878923767,
+      "correct": 360
+    }
+  ],
+  "ann": [
+    {
+      "lr": 0.1,
+      "accuracy": 0.7982062780269058,
+      "correct": 356,
+      "initial_loss": 1.0382986590328138,
+      "final_recorded_loss": 0.32483568094425225,
+      "train_accuracy": 0.8674157303370786,
+      "seconds": 1.2192350999976043
+    },
+    {
+      "lr": 0.01,
+      "accuracy": 0.8094170403587444,
+      "correct": 361,
+      "initial_loss": 1.0382986590328138,
+      "final_recorded_loss": 0.40486838399318115,
+      "train_accuracy": 0.8202247191011236,
+      "seconds": 1.185404700001527
+    },
+    {
+      "lr": 0.001,
+      "accuracy": 0.7533632286995515,
+      "correct": 336,
+      "initial_loss": 1.0382986590328138,
+      "final_recorded_loss": 0.5999093565972831,
+      "train_accuracy": 0.7415730337078652,
+      "seconds": 1.1760957000005874
+    },
+    {
+      "lr": 0.0001,
+      "accuracy": 0.4125560538116592,
+      "correct": 184,
+      "initial_loss": 1.0382986590328138,
+      "final_recorded_loss": 0.8465003494630624,
+      "train_accuracy": 0.40224719101123596,
+      "seconds": 1.150377699999808
+    }
+  ],
+  "train_survived": 171,
+  "test_survived": 171,
+  "baseline": 0.6165919282511211,
+  "versions": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2"
+  },
+  "machine": "Windows-11-10.0.26200-SP0",
+  "hashes": {
+    "titanic_student_train_polluted.csv": "e30fbcfa5d7dd235fe87d55124b24aa2ae9fb0ae9ad8e7b768597cdd381fdf07",
+    "titanic_student_test_polluted.csv": "b42ba27c4cdb9bdd3433f24f61fa02a19a3dc9c8d13f5014eea9ec1673310173",
+    "titanic_teacher_test_ground_truth.csv": "9e71d431df0949e7dcf9c7618e5b49d0323cc8249a0312c8e60a5c526d7b6463"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "validation_seed": 2026,
+  "validation_samples": 2000,
+  "tcn_mae": 0.6620621681213379,
+  "ssm_mae": 0.7316201329231262,
+  "ensemble_mae": 0.6546567546347778,
+  "meaning": "Validation checkpoint MAE before all-data fine-tuning; not hidden-test MAE."
+}

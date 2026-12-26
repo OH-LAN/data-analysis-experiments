@@ -1,0 +1,14 @@
+{"heldout_mae": 0.6546567546347778, "ssm_weight": 0.2, "tcn_mae": 0.6620621681213379, "ssm_mae": 0.7316201329231262}
+{"model": "tcn", "all_data_epoch": 1, "training_mae": 0.6552104359849329, "elapsed": 10.9}
+{"model": "tcn", "all_data_epoch": 2, "training_mae": 0.6548578371750872, "elapsed": 19.0}
+{"model": "tcn", "all_data_epoch": 3, "training_mae": 0.6545527995460995, "elapsed": 27.3}
+{"model": "tcn", "all_data_epoch": 4, "training_mae": 0.6536127346779027, "elapsed": 36.3}
+{"model": "tcn", "all_data_epoch": 5, "training_mae": 0.6533051369007778, "elapsed": 44.8}
+{"model": "tcn", "all_data_epoch": 6, "training_mae": 0.6530742248815585, "elapsed": 52.8}
+{"model": "ssm", "all_data_epoch": 1, "training_mae": 0.7218323080153903, "elapsed": 54.2}
+{"model": "ssm", "all_data_epoch": 2, "training_mae": 0.7209811559697457, "elapsed": 55.3}
+{"model": "ssm", "all_data_epoch": 3, "training_mae": 0.720922758943235, "elapsed": 56.5}
+{"model": "ssm", "all_data_epoch": 4, "training_mae": 0.7204106143025849, "elapsed": 57.5}
+{"model": "ssm", "all_data_epoch": 5, "training_mae": 0.7202205784316659, "elapsed": 58.9}
+{"model": "ssm", "all_data_epoch": 6, "training_mae": 0.7201383713138666, "elapsed": 60.2}
+Saved outputs/submission.csv

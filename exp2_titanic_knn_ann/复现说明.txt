@@ -1,0 +1,4 @@
+Python 3.12.14
+依赖：numpy==2.3.5 pandas==3.0.1
+运行：python experiment.py --data-dir "数据目录" --out results
+数据目录内放置原始三份 CSV。报告附录包含完整核心脚本。
